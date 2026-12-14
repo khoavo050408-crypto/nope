@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Triết của Trân — Hiểu từng câu, vững kiến thức</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div class="brand" onclick="goHome()">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+        </div>
+        <span class="brand-text">Triết của Trân</span>
+      </div>
+
+      <div class="nav-actions">
+        <div class="theme-switcher" title="Đổi giao diện màu sắc">
+          <button class="theme-btn active" data-set-theme="emerald" onclick="setTheme('emerald')">
+            <span class="dot" style="background:#047857"></span>Ngọc Lục Bảo
+          </button>
+          <button class="theme-btn" data-set-theme="indigo" onclick="setTheme('indigo')">
+            <span class="dot" style="background:#4338CA"></span>Tím Chàm
+          </button>
+          <button class="theme-btn" data-set-theme="midnight" onclick="setTheme('midnight')">
+            <span class="dot" style="background:#38BDF8"></span>Ban Đêm
+          </button>
+        </div>
+
+        <button class="btn btn-outline btn-sm" onclick="openModal()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          Nhập mã (<span id="unlockedCountBadge">1/5</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME VIEW -->
+    <section id="homeView">
+      <div class="hero">
+        <div class="pill-badge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Giáo trình Triết học Mác – Lênin (2019) | 100 Câu hỏi đầy đủ
+        </div>
+        <h1>Hiểu từng câu, vững kiến thức</h1>
+        <p>Nền tảng ôn tập thông minh của Trân giúp sinh viên củng cố trọn vẹn Chương 1 & Chương 2 qua từng câu hỏi trắc nghiệm có trích dẫn trang giáo trình và giải thích chi tiết tức thì.</p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-lg" onclick="startQuiz('FREE', 5, true)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            Làm thử miễn phí 5 câu
+          </button>
+          <button class="btn btn-outline btn-lg" onclick="openModal()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            Nhập mã truy cập
+          </button>
+        </div>
+
+        <div class="hero-subnote">
+          ✨ Tùy chọn ôn theo từng chuyên đề hoặc trộn ngẫu nhiên toàn bộ câu hỏi đã mở khóa
+        </div>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Xem đáp án ngay</h3>
+          <p>Biết đúng/sai tức thì kèm số trang giáo trình và phân tích chi tiết từng phương án.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Không giới hạn thời gian</h3>
+          <p>Ôn tập chủ động theo tốc độ riêng, hỗ trợ đánh dấu câu khó và luyện lại câu sai.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3>Chia nhỏ theo chuyên đề</h3>
+          <p>Phủ kín 100 câu trọng tâm Chương 1 & Chương 2 theo từng mã khóa riêng biệt.</p>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>Danh mục chuyên đề ôn tập (100 câu)</h2>
+          <p>Mỗi chuyên đề mở khóa bằng mã riêng hoặc mở toàn bộ cùng lúc</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" onclick="resetLocks()">Đặt lại trạng thái khóa</button>
+      </div>
+
+      <div class="modules-grid" id="modulesContainer"></div>
+
+      <div class="practice-bar">
+        <div>
+          <strong style="font-size:1rem; display:block;">Tạo đề luyện tập tùy chỉnh</strong>
+          <span style="font-size:0.85rem; color:var(--text-muted);">Trộn câu hỏi từ các chuyên đề bạn đã mở khóa</span>
+        </div>
+        <div class="practice-controls">
+          <select id="customTopicSelect"></select>
+          <select id="customCountSelect">
+            <option value="5">5 câu hỏi</option>
+            <option value="10" selected>10 câu hỏi</option>
+            <option value="20">20 câu hỏi</option>
+            <option value="25">25 câu hỏi</option>
+            <option value="50">50 câu hỏi</option>
+            <option value="999">Tất cả câu đã mở</option>
+          </select>
+          <button class="btn btn-primary" onclick="startCustomQuiz()">Bắt đầu làm bài</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="quizView" class="hidden">
+      <div class="quiz-layout">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <div>
+              <span id="quizModuleTitle" style="font-weight:700; font-size:0.9rem; color:var(--primary);">Chuyên đề</span>
+              <div style="font-size:0.82rem; color:var(--text-muted);" id="quizCounterText">Câu 1 / 10</div>
+            </div>
+            <div style="display:flex; gap:0.5rem;">
+              <button class="btn btn-ghost btn-sm" id="flagBtn" onclick="toggleFlag()">🚩 Đánh dấu</button>
+              <button class="btn btn-ghost btn-sm" onclick="goHome()">Thoát</button>
+            </div>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progressBar" style="width: 10%;"></div>
+          </div>
+
+          <div class="q-ref" id="qRefTag">Chương 1 • Trang 5</div>
+          <div class="q-text" id="questionText">Nội dung câu hỏi...</div>
+          <div class="options-list" id="optionsContainer"></div>
+
+          <div class="explanation-box hidden" id="explanationBox">
+            <strong>💡 Giải thích chi tiết:</strong>
+            <span id="explanationText"></span>
+          </div>
+
+          <div class="quiz-footer">
+            <button class="btn btn-ghost" id="prevBtn" onclick="prevQuestion()">← Câu trước</button>
+            <div style="display:flex; gap:0.6rem;">
+              <button class="btn btn-outline" id="finishEarlyBtn" onclick="finishQuiz()">Nộp bài</button>
+              <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Câu tiếp theo →</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="palette-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong style="font-size:0.92rem;">Danh sách câu hỏi</strong>
+            <span id="liveScoreBadge" style="font-size:0.8rem; font-weight:700; color:var(--primary);">Đúng: 0</span>
+          </div>
+          <div class="palette-grid" id="paletteGrid"></div>
+          <div style="margin-top:1rem; font-size:0.78rem; color:var(--text-muted); display:grid; gap:0.3rem;">
+            <div>🟢 Trả lời đúng &nbsp; 🔴 Trả lời sai</div>
+            <div>🟠 Chấm cam: Đã gắn cờ xem lại</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULT VIEW -->
+    <section id="resultView" class="hidden">
+      <div class="result-card">
+        <div class="pill-badge">Hoàn thành bài ôn tập</div>
+        <h2 id="resultTitle" style="margin-bottom:0.4rem;">Kết quả của bạn</h2>
+        <p id="resultSubtitle" style="color:var(--text-muted); font-size:0.95rem;">Bạn đã hoàn thành lượt ôn tập trên Triết của Trân.</p>
+
+        <div class="score-ring" id="scorePercent">0%</div>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <span id="statCorrect" style="color:var(--success)">0</span>
+            <small>Câu đúng</small>
+          </div>
+          <div class="stat-box">
+            <span id="statWrong" style="color:var(--danger)">0</span>
+            <small>Câu sai</small>
+          </div>
+          <div class="stat-box">
+            <span id="statSkipped">0</span>
+            <small>Chưa làm</small>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn-primary" id="retryWrongBtn" onclick="retryWrongQuestions()">Luyện lại các câu sai</button>
+          <button class="btn btn-outline" onclick="restartSameQuiz()">Làm lại đề này</button>
+          <button class="btn btn-ghost" onclick="goHome()">Về trang chủ</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    🛡️ <strong>Triết của Trân</strong> — Tài liệu ôn tập tham khảo bám sát Giáo trình Triết học Mác – Lênin (2019), không phải đề thi chính thức.
+  </footer>
+
+  <!-- ACCESS CODE MODAL -->
+  <div class="modal-backdrop" id="accessModal" onclick="if(event.target===this) closeModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 style="font-size:1.15rem;">Nhập mã truy cập chuyên đề</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal()">✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--text-muted);">
+        Nhập mã khóa được cấp để mở khóa từng chuyên đề hoặc mở toàn bộ 100 câu hỏi ôn tập.
+      </p>
+      <div class="modal-input-group">
+        <input type="text" id="codeInput" placeholder="Nhập mã khóa tại đây..." onkeydown="if(event.key==='Enter') submitCode()" />
+        <button class="btn btn-primary" onclick="submitCode()">Mở khóa</button>
+      </div>
+      <div class="feedback-msg" id="codeFeedback"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
